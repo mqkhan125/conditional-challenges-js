@@ -1,4 +1,5 @@
-// conditional Questions
+// 🔣 Condition-Based Questions
+
 // Q1. on a shopping website , calculate the total cost of a product when given the price per item (price = 150) and
 // the quantity (quantity = 3) also calculate a 10% discount on the total cost and display the discount price.
 
@@ -316,4 +317,207 @@ if(year % 400 === 0) {
   console.log("Not leap year");
 }
 
+
+      // ✅ Q18. Check if a year is a leap year. Ask the user to enter a year and check if it is a leap year using conditions.
+
+      //  Q6. find sum of natural number ?
+       let pr = prompt("Enter number")
+
+       if(pr === null){
+        console.log("Cancelled")
+       }
+       else{
+        let n = Number(pr)
+        if(isNaN(n)){
+        console.log("invalid input")
+       }
+
+       else{
+          if(n > 0){
+             let sum = 0;
+            for (let i = 0; i <= n; i++){
+             sum += i;
+            }
+            console.log(sum)
+          }
+          else{
+             console.log("should be +iv number and more than 0")
+          }
+       }
+       }
+
+      // Q19 find the factorial of natural number?
+       let prom = prompt("Enter number")
+       if(prom === null){
+        console.log("Cancelled")
+       }
+       else{
+        let n = Number(prom)
+        if(isNaN(n)){
+        console.log("invalid input")
+       }
+
+       else{
+          if(n > 0){
+             let factorial = 1;
+            for (let i = 1; i <= n; i++){
+             factorial *= i;
+            }
+            console.log(factorial)
+          }
+          else{
+             console.log("should be +iv number and more than 0")
+          }
+       }
+       }
+
+      // Qno20. find the factor of n number like 12 = 1,2,3,4,6,12
+      let pp = prompt("Enter number")
+      if(pp === null){
+          console.log("Cancelled")
+      }
+      else{
+        let n = Number(pp)
+
+          if(isNaN(n)){
+            console.log("Enter valid number")
+          }
+
+          else{
+            if(n > 0){
+              console.log("positive number")
+              for(let i = 1; i <= n; i++){
+                if(n % i === 0){
+                  console.log(i)
+                }
+              }
+            }
+            else{
+              console.log("should be +iv and more than 0 number")
+            }
+          }
+          }
+
+      // Qno21. find the factor of n number like 12 = 1,2,3,4,6,12. Solve to more optimize way.
+      let ppp = prompt("Enter number")
+      if(ppp === null){
+          console.log("Cancelled")
+      }
+      else{
+        let n = Number(ppp)
+
+          if(isNaN(n)){
+            console.log("Enter valid number")
+          }
+
+          else{
+            if(n > 0){
+              console.log("positive number")
+              for(let i = 1; i <= Math.floor(n/2); i++){
+                if(n % i === 0){
+                  console.log(i)
+                }
+              }
+              console.log(n)
+            }
+            else{
+              console.log("should be +iv and more than 0 number")
+            }
+          }
+          }
+
+      // Qno22. find the prime number using loop.
+      let promt = prompt("Enter number")
+      if(promt === null){
+          console.log("Cancelled")
+      }
+      else{
+        let n = Number(promt)
+
+          if(isNaN(n)){
+            console.log("Enter valid number")
+          }
+
+          else{
+            if(n > 0){
+              console.log("positive number")
+            let primeNumber = true;
+          for (let i = 2; i <= Math.floor(n/2); i++){
+            if(n%i === 0){
+              primeNumber = false;
+              break;
+            }
+          }
+             console.log(primeNumber)
+             console.log(prime(n))
+            }
+            else{
+              console.log("should be +iv and more than 0 number")
+            }
+          }
+          }
+
+      // Qno23. find the prime number using function method.
+      let prp = prompt("Enter number")
+      if(prp === null){
+          console.log("Cancelled")
+      }
+      else{
+        let n = Number(prp)
+
+          if(isNaN(n)){
+            console.log("Enter valid number")
+          }
+
+          else{
+            if(n > 0){
+              console.log("positive number")
+              console.log(isPrime(n))
+            }
+            else{
+              console.log("should be +iv and more than 0 number")
+            }
+          }
+          }
+
+          function isPrime(n){
+            if(n <= 0) return false;
+            if(n === 2) return true;
+            if(n % 2 === 0) return false;
+
+            for (let i = 3; i <= Math.floor(Math.sqrt(n)); i += 2){ // n= 37 sqrt 37 = 6 suppose 6 * 6 = 36+1 = 37. 1,2,3,4,5,6
+              // i start with 3 => 3,5 b/c i = i + 2; 3, 2 add tu 5 hojay ga...
+              if(n%i === 0) return false;
+            } // 1 2
+            return true;
+          }
+
+      // Qno24. find the prime number using function method.
+      let prr = prompt("Enter number")
+      if(prr === null){
+          console.log("Cancelled")
+      }
+      else{
+        let n = Number(prr)
+
+          if(isNaN(n)){
+            console.log("Enter valid number")
+          }
+
+          else{
+            if(n > 0){
+
+              let sum = 0;
+              while(n > 0){ //n = 123  , n=12
+                let rem = n%10; // 123 % 10 =3. 10*12=120 rem =3   12%10 10*1=10 rem =2 1%10 0.1  rem=1
+                sum += rem; // 0 + 3=3 sum =3+2=5 +1=6            sum = 0,3,2,1
+               n = Math.floor(n/10) // n =123 123/10 =12 n = 12/10 =1 1/10 = 0
+              }
+              console.log(sum)
+            }
+            else{
+              console.log("should be +iv and more than 0 number")
+            }
+          }
+          }
 
